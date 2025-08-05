@@ -1,0 +1,8 @@
+@import "@fontsource/inter/index.css";
+@import "tailwindcss";
+
+
+
+body {
+  font-family: 'Inter', sans-serif;
+}
